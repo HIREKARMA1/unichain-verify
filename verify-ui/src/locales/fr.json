@@ -15,8 +15,7 @@
   "Tab": {
     "upload": "Télécharger le code QR",
     "scan": "Scanner le code QR",
-    "VP_Verification": "Vérification du vice-président",
-    "ble": "BLE"
+    "VP_Verification": "Vérification du vice-président"
   },
   "Upload": {
     "format": "Formats de fichiers autorisés : PNG/JPEG/JPG/PDF \n Taille du fichier : 10 Ko à 5 Mo"
@@ -123,7 +122,6 @@
     "qrNotDetected": "Aucun lecteur MultiFormat n'a pu détecter le code QR.",
     "qrNotSupported": "Le format de code QR n'est pas pris en charge.",
     "unsupportedFileSize": "Taille de fichier non prise en charge. ",
-    "verificationMethodComingSoon": "À venir",
     "unsupportedFileType": "Format de fichier non pris en charge. ",
     "pageNotFound": "Page introuvable !!",
     "failToGenerateQrCode": "Oups ! Nous ne parvenons pas à générer la demande de vérification. Veuillez réessayer plus tard.",

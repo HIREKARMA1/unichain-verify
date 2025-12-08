@@ -15,8 +15,7 @@
   "Tab": {
     "upload": "Carregar código QR",
     "scan": "Digitalize o código QR",
-    "VP_Verification": "Verificação de vice-presidente",
-    "ble": "BLE"
+    "VP_Verification": "Verificação de vice-presidente"
   },
   "Upload": {
     "format": "Formatos de arquivo permitidos: PNG/JPEG/JPG/PDF \n Tamanho do arquivo – 10 KB a 5 MB"
@@ -123,7 +122,6 @@
     "qrNotDetected": "Nenhum leitor MultiFormat conseguiu detectar o código QR.",
     "qrNotSupported": "O formato do código QR não é compatível.",
     "unsupportedFileSize": "Tamanho do arquivo não suportado. O tamanho do arquivo deve estar entre 10 KB e 5 MB.",
-    "verificationMethodComingSoon": "Em breve",
     "unsupportedFileType": "Formato de arquivo não suportado. Os formatos de arquivo permitidos são: png, jpeg, jpg, pdf",
     "pageNotFound": "Página não encontrada!!",
     "failToGenerateQrCode": "Opa! Estamos com problemas para gerar a solicitação de verificação. Tente novamente mais tarde.",

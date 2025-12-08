@@ -54,12 +54,6 @@ function VerificationMethodTabs(props: any) {
     dispatch(resetVpRequest());
   }
 
-  function showAlert() {
-    dispatch(
-      raiseAlert({ ...AlertMessages().verificationMethodComingSoon, open: true })
-    );
-  }
-
   const handlePrevious = () => {
     if (carouselRef.current) {
       carouselRef.current.scrollBy({ left: -200, behavior: "smooth" });
@@ -117,13 +111,6 @@ function VerificationMethodTabs(props: any) {
                 switchToVerificationMethod("VERIFY");
                 navigate(Pages.VerifyCredentials);
               }}
-            />
-            <Tab
-              id="ble-tab"
-              active={false}
-              label={t('ble')}
-              disabled
-              onClick={showAlert}
             />
           </div>
         </div>

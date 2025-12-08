@@ -15,8 +15,7 @@
   "Tab": {
     "upload": "QR ಕೋಡ್ ಅನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
     "scan": "QR ಕೋಡ್ ಅನ್ನು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ",
-    "VP_Verification": "VP ಪರಿಶೀಲನೆ",
-    "ble": "BLE"
+    "VP_Verification": "VP ಪರಿಶೀಲನೆ"
   },
   "Upload": {
     "format": "ಅನುಮತಿಸಲಾದ ಫೈಲ್ ಫಾರ್ಮ್ಯಾಟ್‌ಗಳು: PNG/JPEG/JPG/PDF \n ಫೈಲ್ ಗಾತ್ರ - 10KB ನಿಂದ 5MB"
@@ -123,7 +122,6 @@
     "qrNotDetected": "QR ಕೋಡ್ ಅನ್ನು ಪತ್ತೆಹಚ್ಚಲು ಯಾವುದೇ ಮಲ್ಟಿಫಾರ್ಮ್ ರೀಡರ್‌ಗಳಿಗೆ ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.",
     "qrNotSupported": "QR ಕೋಡ್ ಸ್ವರೂಪವು ಬೆಂಬಲಿತವಾಗಿಲ್ಲ.",
     "unsupportedFileSize": "ಫೈಲ್ ಗಾತ್ರವು ಬೆಂಬಲಿತವಾಗಿಲ್ಲ. ",
-    "verificationMethodComingSoon": "ಶೀಘ್ರದಲ್ಲೇ ಬರಲಿದೆ",
     "unsupportedFileType": "ಬೆಂಬಲಿಸದ ಫೈಲ್ ಫಾರ್ಮ್ಯಾಟ್.",
     "pageNotFound": "ಪುಟ ಕಂಡುಬಂದಿಲ್ಲ!!",
     "failToGenerateQrCode": "ಓಹ್! ಪರಿಶೀಲನೆ ವಿನಂತಿಯನ್ನು ರಚಿಸುವಲ್ಲಿ ನಾವು ಸಮಸ್ಯೆಯನ್ನು ಹೊಂದಿದ್ದೇವೆ. ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",

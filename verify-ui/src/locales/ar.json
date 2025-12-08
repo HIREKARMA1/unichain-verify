@@ -15,8 +15,7 @@
   "Tab": {
     "upload": "تحميل رمز الاستجابة السريعة",
     "scan": "مسح رمز الاستجابة السريعة",
-    "VP_Verification": "التحقق من نائب الرئيس",
-    "ble": "بليه"
+    "VP_Verification": "التحقق من نائب الرئيس"
   },
   "Upload": {
     "format": "تنسيقات الملفات المسموح بها: PNG/JPEG/JPG/PDF \n حجم الملف - 10 كيلو بايت إلى 5 ميجابايت"
@@ -123,7 +122,6 @@
     "qrNotDetected": "لم يتمكن أي قارئ MultiFormat من اكتشاف رمز الاستجابة السريعة.",
     "qrNotSupported": "تنسيق رمز الاستجابة السريعة غير مدعوم.",
     "unsupportedFileSize": "حجم الملف غير مدعوم. ",
-    "verificationMethodComingSoon": "قريباً",
     "unsupportedFileType": "تنسيق الملف غير معتمد. ",
     "pageNotFound": "الصفحة غير موجودة!!",
     "failToGenerateQrCode": "عفوًا! نواجه مشكلة في إنشاء طلب التحقق. يُرجى إعادة المحاولة لاحقًا.",

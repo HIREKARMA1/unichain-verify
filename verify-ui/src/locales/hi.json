@@ -15,8 +15,7 @@
   "Tab": {
     "upload": "QR कोड अपलोड करें",
     "scan": "स्कैन क्यू आर कोड",
-    "VP_Verification": "वीपी सत्यापन",
-    "ble": "बीएलई"
+    "VP_Verification": "वीपी सत्यापन"
   },
   "Upload": {
     "format": "अनुमत फ़ाइल प्रारूप: PNG/JPEG/JPG/PDF \n फ़ाइल का आकार - 10KB से 5MB"
@@ -123,7 +122,6 @@
     "qrNotDetected": "कोई भी मल्टीफ़ॉर्मेट रीडर क्यूआर कोड का पता लगाने में सक्षम नहीं था।",
     "qrNotSupported": "क्यूआर कोड प्रारूप समर्थित नहीं है.",
     "unsupportedFileSize": "फ़ाइल का आकार समर्थित नहीं है. ",
-    "verificationMethodComingSoon": "जल्द आ रहा है",
     "unsupportedFileType": "असमर्थित फ़ाइल स्वरूप। ",
     "pageNotFound": "पृष्ठ नहीं मिला!!",
     "failToGenerateQrCode": "उफ़! हमें सत्यापन अनुरोध उत्पन्न करने में समस्या हो रही है। कृपया बाद में पुनः प्रयास करें।",

@@ -42,15 +42,19 @@ export const fetchVerificationSteps = (
   let VerificationStepsContent: VerificationStepsContentType = getVerificationStepsContent();
 
   if (method !== "VERIFY") {
-    return VerificationStepsContent[method].map((step, index) => ({
-      ...step,
-      stepNumber: index + 1,
-      isCompleted: index + 1 < activeScreen,
-      isActive: index + 1 === activeScreen,
-    }));
+    return VerificationStepsContent[method]
+      .filter(step => step.label?.toLowerCase() !== "ble" && step.label?.toLowerCase() !== "tab.ble")
+      .map((step, index) => ({
+        ...step,
+        stepNumber: index + 1,
+        isCompleted: index + 1 < activeScreen,
+        isActive: index + 1 === activeScreen,
+      }));
   }
 
-  const verifySteps = VerificationStepsContent.VERIFY;
+  const verifySteps = VerificationStepsContent.VERIFY.filter(
+  step => step.label?.toLowerCase() !== "ble" && step.label?.toLowerCase() !== "tab.ble"
+  );
   const stepMap = Object.fromEntries(verifySteps.map((step) => [step.label, step]));
 
   const selectedSteps = [];

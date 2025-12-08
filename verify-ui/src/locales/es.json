@@ -15,8 +15,7 @@
   "Tab": {
     "upload": "Subir código QR",
     "scan": "Escanear código QR",
-    "VP_Verification": "Verificación de vicepresidente",
-    "ble": "BLE"
+    "VP_Verification": "Verificación de vicepresidente"
   },
   "Upload": {
     "format": "Formatos de archivo permitidos: PNG/JPEG/JPG/PDF \n Tamaño de archivo: 10 KB a 5 MB"
@@ -123,7 +122,6 @@
     "qrNotDetected": "Ningún lector multiformato pudo detectar el código QR.",
     "qrNotSupported": "El formato de código QR no es compatible.",
     "unsupportedFileSize": "El tamaño del archivo no es compatible. El tamaño del archivo debe estar entre 10 KB y 5 MB",
-    "verificationMethodComingSoon": "Muy pronto",
     "unsupportedFileType": "Formato de archivo no compatible. Los formatos de archivo permitidos son: png, jpeg, jpg, pdf",
     "pageNotFound": "¡¡Página no encontrada!!",
     "failToGenerateQrCode": "¡Ups! Estamos teniendo problemas para generar la solicitud de verificación. Vuelve a intentarlo más tarde",
