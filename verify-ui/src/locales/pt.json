@@ -14,8 +14,7 @@
   },
   "Tab": {
     "upload": "Carregar código QR",
-    "scan": "Digitalize o código QR",
-    "VP_Verification": "Verificação de vice-presidente"
+    "scan": "Digitalize o código QR"
   },
   "Upload": {
     "format": "Formatos de arquivo permitidos: PNG/JPEG/JPG/PDF \n Tamanho do arquivo – 10 KB a 5 MB"
@@ -83,10 +82,6 @@
       }
     },
     "VERIFY": {
-      "InitiateVpRequest": {
-        "label": "Iniciar processo de solicitação de VP",
-        "description": "Clique <span> Solicitar credenciais verificáveis <span> Para iniciar o processo de verificação de credenciais"
-      },
       "SelectCredential": {
         "label": "Selecione tipos de credenciais",
         "description": "Escolha as credenciais verificáveis ​​(VCs) da lista a ser solicitada na carteira móvel."
@@ -130,23 +125,6 @@
     "partialCredentialShared": "Verificação concluída com credenciais parciais. Observe que algumas credenciais solicitadas estão faltando.",
     "validationFailure": "Não foi possível validar a resposta de verificação. Certifique-se de que a resposta está correta e tente novamente.",
     "incorrectCredential": "As credenciais compartilhadas não correspondem às solicitadas. Forneça as credenciais corretas e tente novamente."
-  },
-  "OvpErrors": {
-    "invalidScope": "Escopo inválido",
-    "invalidRequest": "Verifique sua entrada e tente novamente",
-    "invalidClient": "Cliente inválido",
-    "vpFormatsNotSupported": "Formatos VP não suportados",
-    "invalidPresentationDefinitionUri": "URI de definição de apresentação inválido",
-    "invalidPresentationDefinitionReference": "Referência de definição de apresentação inválida",
-    "resourceNotFound": "Algo deu errado com sua solicitação. Verifique e tente novamente.",
-    "requestTimeOut": "A solicitação demorou muito. ",
-    "uriTooLong": "O URL é muito longo. ",
-    "internalServerError": "Estamos com problemas para processar sua solicitação. Por favor, tente novamente mais tarde.",
-    "serverUnavailable": "O serviço não está disponível no momento. Tente novamente mais tarde.",
-    "invalidVpToken": "O serviço está indisponível no momento. Por favor, tente novamente mais tarde.",
-    "unsupportedFormat": "Formatos VP não suportados",
-    "invalidResources": "O recurso solicitado é inválido.",
-    "invalidParams": "Parâmetros inválidos!!"
   },
   "CopyRight": {
     "content": "2025 © Unichain - Desenvolvido por INJI - Todos os direitos reservados."

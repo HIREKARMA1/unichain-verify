@@ -9,7 +9,6 @@ import { MdArrowForwardIos } from "react-icons/md";
 import { MdArrowBackIos } from "react-icons/md";
 import { useTranslation } from 'react-i18next';
 import { useNavigate } from "react-router-dom";
-import { resetVpRequest } from "../../../../redux/features/verify/vpVerificationState";
 
 const Tab = ({
   id,
@@ -51,7 +50,6 @@ function VerificationMethodTabs(props: any) {
 
   function switchToVerificationMethod(method: VerificationMethod) {
     dispatch(goToHomeScreen({ method }));
-    dispatch(resetVpRequest());
   }
 
   const handlePrevious = () => {
@@ -103,7 +101,7 @@ function VerificationMethodTabs(props: any) {
                 navigate(Pages.Scan);
               }}
             />
-            <Tab
+            {/* <Tab
               id="vp-verification-tab"
               active={method === "VERIFY"}
               label={t('VP_Verification')}
@@ -111,7 +109,7 @@ function VerificationMethodTabs(props: any) {
                 switchToVerificationMethod("VERIFY");
                 navigate(Pages.VerifyCredentials);
               }}
-            />
+            /> */}
           </div>
         </div>
         <div className="absolute right-0 h-full w-12 bg-light-gradient md:hidden grid items-center">

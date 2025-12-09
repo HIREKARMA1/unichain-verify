@@ -30,7 +30,7 @@ export type AlertInfo = {
   autoHideDuration?: number;
 };
 
-export type VerificationMethod = "SCAN" | "UPLOAD" | "VERIFY" | "TO_BE_SELECTED";
+export type VerificationMethod = "SCAN" | "UPLOAD" | "TO_BE_SELECTED";
 
 export type InternetConnectionStatus =
   | "ONLINE"
@@ -74,7 +74,6 @@ export type LanguageObject = {
 export interface VerificationStepsContentType {
   SCAN: VerificationStep[];
   UPLOAD: VerificationStep[];
-  VERIFY: VerificationStep[];
   TO_BE_SELECTED: VerificationStep[];
 }
 export interface claim {
@@ -106,27 +105,6 @@ export interface PresentationDefinition {
   input_descriptors: InputDescriptor[];
 }
 
-export type VpSubmissionResultInt = {
-  vc: LdpVc | object;
-  vcStatus: VcStatus;
-  view?: boolean;
-};
-
-export type VerifyState = {
-  isLoading: boolean;
-  flowType: "crossDevice" | "sameDevice";
-  method: string;
-  activeScreen: number;
-  verificationSubmissionResult: VpSubmissionResultInt[];
-  SelectionPanel: boolean;
-  isShowResult: boolean;
-  selectedClaims: claim[];
-  originalSelectedClaims: claim[];
-  unVerifiedClaims: claim[];
-  sharingType: VCShareType;
-  isPartiallyShared: boolean;
-  presentationDefinition: PresentationDefinition;
-};
 
 export enum VCShareType {
   SINGLE = "single",

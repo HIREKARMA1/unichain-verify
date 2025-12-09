@@ -1,44 +1,33 @@
 import React, { useEffect, useState } from "react";
-import { useVerificationFlowSelector, useVerifyFlowSelector } from "../../../redux/features/verification/verification.selector";
 import { convertToId, fetchVerificationSteps } from "../../../utils/misc";
 import i18n from "i18next";
 import { useAppSelector } from "../../../redux/hooks";
 import { VerificationMethod } from "../../../types/data-types";
 import { isRTL } from "../../../utils/i18n";
+import { useVerificationFlowSelector } from "../../../redux/features/verification/verification.selector";
 
 const DesktopStepper: React.FC = () => {
   const { mainActiveScreen, method } = useVerificationFlowSelector((state) => ({
     mainActiveScreen: state.activeScreen,
     method: state.method,
   }));
-  const verifyState = useVerifyFlowSelector((state) => state);
-  const activeScreen = method === "VERIFY" ? verifyState.activeScreen : mainActiveScreen;
+  const activeScreen = mainActiveScreen;
   const language = useAppSelector((state) => state.common.language);
   const rtl = isRTL(language);
 
   const [steps, setSteps] = useState(() =>
-    fetchVerificationSteps(
-      method as VerificationMethod,
-      verifyState.isPartiallyShared,
-      verifyState.flowType,
-      activeScreen
-    )
+    fetchVerificationSteps(method as VerificationMethod, false, "crossDevice", activeScreen)
   );
 
   useEffect(() => {
     const updateSteps = () => {
-      const newSteps = fetchVerificationSteps(
-        method as VerificationMethod,
-        verifyState.isPartiallyShared,
-        verifyState.flowType,
-        activeScreen
-      );
+      const newSteps = fetchVerificationSteps(method as VerificationMethod, false, "crossDevice", activeScreen);
       setSteps(newSteps);
     };
     updateSteps();
     i18n.on("languageChanged", updateSteps);
     return () => i18n.off("languageChanged", updateSteps);
-  }, [method, verifyState.isPartiallyShared, verifyState.flowType, activeScreen]);
+  }, [method, activeScreen]);
 
   const isLastStep = (index: number) => steps.length - 1 === index;
   const isStepCompleted = (index: number) => activeScreen > index;
@@ -87,7 +76,7 @@ const DesktopStepper: React.FC = () => {
                     id={`${convertToId(step.label)}-description`}
                     className={`${marginClass} text-normalTextSize text-stepperDescription font-normal col-end-13`}
                   >
-                    {(step.description || "").split("<span>").map((text, index) =>
+                    {(step.description || "").split("<span>").map((text: string, index: number) =>
                       index % 2 === 1 ? (
                         <span key={index} style={{ fontStyle: "italic" }}>
                           "{text.trim()}"

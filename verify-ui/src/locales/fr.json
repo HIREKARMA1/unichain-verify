@@ -14,8 +14,7 @@
   },
   "Tab": {
     "upload": "Télécharger le code QR",
-    "scan": "Scanner le code QR",
-    "VP_Verification": "Vérification du vice-président"
+    "scan": "Scanner le code QR"
   },
   "Upload": {
     "format": "Formats de fichiers autorisés : PNG/JPEG/JPG/PDF \n Taille du fichier : 10 Ko à 5 Mo"
@@ -83,10 +82,6 @@
       }
     },
     "VERIFY": {
-      "InitiateVpRequest": {
-        "label": "Lancer le processus de demande de vice-président",
-        "description": "Faire un clic <span> Demander des informations d'identification vérifiables <span> Pour initier le processus de vérification des informations d'identification"
-      },
       "SelectCredential": {
         "label": "Sélectionnez des types d'identification",
         "description": "Choisissez les informations d'identification vérifiables (VC) dans la liste à demander au portefeuille mobile."
@@ -130,23 +125,6 @@
     "partialCredentialShared": "Vérification terminée avec des identifiants partiels. Veuillez noter que certains identifiants demandés sont manquants.",
     "validationFailure": "Nous n'avons pas pu valider la réponse de vérification. Veuillez vous assurer que la réponse est correcte et réessayer.",
     "incorrectCredential": "Les informations d'identification partagées ne correspondent pas à celles demandées. Veuillez fournir les informations d'identification correctes et réessayer."
-  },
-  "OvpErrors": {
-    "invalidScope": "Portée invalide",
-    "invalidRequest": "Veuillez vérifier votre saisie et réessayer",
-    "invalidClient": "Client invalide",
-    "vpFormatsNotSupported": "Formats VP non pris en charge",
-    "invalidPresentationDefinitionUri": "URI de définition de présentation non valide",
-    "invalidPresentationDefinitionReference": "Référence de définition de présentation non valide",
-    "resourceNotFound": "Quelque chose s'est mal passé avec votre demande. ",
-    "requestTimeOut": "La demande a pris trop de temps. ",
-    "uriTooLong": "L'URL est trop longue. ",
-    "internalServerError": "Nous rencontrons des difficultés pour traiter votre demande. ",
-    "serverUnavailable": "Le service est actuellement indisponible. ",
-    "invalidVpToken": "Les informations d'identification ne répondent pas aux exigences. ",
-    "unsupportedFormat": "Formats VP non pris en charge",
-    "invalidResources": "La ressource demandée n'est pas valide.",
-    "invalidParams": "Paramètres invalides !!"
   },
   "CopyRight": {
     "content": "2025 © Unichain - Propulsé par INJI - Tous droits réservés."
