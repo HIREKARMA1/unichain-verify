@@ -10,7 +10,7 @@
   "Header": {
     "heading": "Verify credentials ",
     "headingHighlight": "with ease!",
-    "description": "Effortlessly verify credentials with Inji Verify! Just scan the QR code or upload it for instant validation, following the steps below."
+    "description": "Effortlessly verify credentials with  Crowdly! Just scan the QR code or upload it for instant validation, following the steps below."
   },
   "Tab": {
     "upload": "Upload QR Code",
@@ -127,7 +127,7 @@
     "incorrectCredential":"The credentials shared do not match the requested ones. Please provide the correct credentials and try again."
   },
   "CopyRight": {
-    "content": "2025 © Unichain - Powered by INJI - All rights reserved."
+    "content": "2025 © Unichain - Powered by Crowdly - All rights reserved."
   },
   "CameraAccessDenied": {
     "header": "Camera Access Denied",
