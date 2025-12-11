@@ -2,7 +2,6 @@ import {combineReducers, configureStore} from "@reduxjs/toolkit";
 import verificationFlowReducer from './features/verification/verification.slice';
 import alertsReducer from "./features/alerts/alerts.slice";
 import applicationStateReducer from "./features/application-state/application-state.slice";
-import vpVerificationReducer from "./features/verify/vpVerificationState"
 import createSagaMiddleware from "redux-saga";
 import commonReducer from './features/common/commonSlice'
 
@@ -12,8 +11,7 @@ const rootReducer = combineReducers({
     verification: verificationFlowReducer,
     alert: alertsReducer,
     appState: applicationStateReducer,
-    common:commonReducer,
-    verify: vpVerificationReducer
+    common:commonReducer
 });
 
 const store = configureStore({

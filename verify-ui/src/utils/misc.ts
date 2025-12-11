@@ -39,52 +39,10 @@ export const fetchVerificationSteps = (
   activeScreen: number = 1 // default to first step if not passed
 ) => {
   
-  let VerificationStepsContent: VerificationStepsContentType = getVerificationStepsContent();
+  const VerificationStepsContent: VerificationStepsContentType = getVerificationStepsContent();
 
-  if (method !== "VERIFY") {
-    return VerificationStepsContent[method].map((step, index) => ({
-      ...step,
-      stepNumber: index + 1,
-      isCompleted: index + 1 < activeScreen,
-      isActive: index + 1 === activeScreen,
-    }));
-  }
-
-  const verifySteps = VerificationStepsContent.VERIFY;
-  const stepMap = Object.fromEntries(verifySteps.map((step) => [step.label, step]));
-
-  const selectedSteps = [];
-
-  selectedSteps.push(
-    stepMap[i18next.t("VerificationStepsContent:VERIFY.InitiateVpRequest.label")]
-  );
-
-  if (isPartiallyShared) {
-    selectedSteps.push(
-      stepMap[i18next.t("VerificationStepsContent:VERIFY.RequestMissingCredential.label")]
-    );
-  } else {
-    selectedSteps.push(
-      stepMap[i18next.t("VerificationStepsContent:VERIFY.SelectCredential.label")]
-    );
-  }
-
-  if (flowType === "sameDevice") {
-    selectedSteps.push(
-      stepMap[i18next.t("VerificationStepsContent:VERIFY.SelectWallet.label")]
-    );
-  } else {
-    selectedSteps.push(
-      stepMap[i18next.t("VerificationStepsContent:VERIFY.ScanQrCode.label")]
-    );
-  }
-
-  selectedSteps.push(
-    stepMap[i18next.t("VerificationStepsContent:VERIFY.DisplayResult.label")]
-  );
-
-  return selectedSteps
-    .filter(Boolean)
+  return VerificationStepsContent[method]
+    .filter(step => step.label?.toLowerCase() !== "ble" && step.label?.toLowerCase() !== "tab.ble")
     .map((step, index) => ({
       ...step,
       stepNumber: index + 1,
@@ -92,6 +50,7 @@ export const fetchVerificationSteps = (
       isActive: index + 1 === activeScreen,
     }));
 };
+
 
 export const getRangeOfNumbers = (length: number): number[] => {
     return Array.from(new Array(length), (x, i) => i + 1);

@@ -6,14 +6,9 @@ import DisplayVcDetailView from "./DisplayVcDetailView";
 import { Button } from "../commons/Button";
 import { useTranslation } from "react-i18next";
 import { useAppDispatch } from "../../../../redux/hooks";
-import {
-  goToHomeScreen,
-  qrReadInit,
-} from "../../../../redux/features/verification/verification.slice";
+import { goToHomeScreen, qrReadInit } from "../../../../redux/features/verification/verification.slice";
 import { decodeSdJwtToken } from "../../../../utils/decodeSdJwt";
 import { AnyVc, LdpVc, SdJwtVc } from "../../../../types/data-types";
-import { resetVpRequest } from "../../../../redux/features/verify/vpVerificationState";
-import { DisplayTimeout } from "../../../../utils/config";
 
 const Result = () => {
   const { vc, vcStatus } = useVerificationFlowSelector((state) => state.verificationResult ?? { vc: null, vcStatus: null });
@@ -24,7 +19,7 @@ const Result = () => {
   const { t } = useTranslation();
   const dispatch = useAppDispatch();
   const timerRef = useRef<NodeJS.Timeout | null>(null);
-  
+
   const handleVerifyAnotherQrCode = () => {
     if (method === "SCAN") {
       dispatch(qrReadInit({ method: "SCAN" }));
@@ -35,7 +30,7 @@ const Result = () => {
       }, 50);
     }
   };
-  
+
   useEffect(() => {
     const fetchDecodedClaims = async () => {
       if (typeof vc === "string") {
@@ -44,7 +39,7 @@ const Result = () => {
         setCredentialType(claims.regularClaims.vct);
       } else {
         setClaims(vc as LdpVc);
-        const typeEntry = vc.type[1];
+        const typeEntry = vc?.type?.[1];
         if (typeof typeEntry === "string") {
           setCredentialType(typeEntry);
         } else if (typeof typeEntry === "object" && "_value" in typeEntry) {
@@ -52,24 +47,8 @@ const Result = () => {
         }
       }
     };
-    fetchDecodedClaims();
+    if (vc) fetchDecodedClaims();
   }, [vc]);
-
-  const clearTimer = () => {
-    if (timerRef.current) {
-      clearTimeout(timerRef.current);
-      timerRef.current = null;
-    }
-  };
-
-  useEffect(() => {
-    clearTimer();
-    timerRef.current = setTimeout(() => {
-      dispatch(resetVpRequest());
-    }, DisplayTimeout);
-
-    return () => clearTimer();
-  }, [dispatch]);
 
   return (
     <div id="result-section" className="relative mb-[100px]">

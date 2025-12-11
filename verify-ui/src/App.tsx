@@ -13,7 +13,6 @@ import store, { RootState } from "./redux/store";
 import { isRTL } from "./utils/i18n";
 import { VerificationMethod } from "./types/data-types";
 import { goToHomeScreen } from "./redux/features/verification/verification.slice";
-import { Verify } from "./pages/Verify";
 import PageTemplate from "./components/PageTemplate";
 
 function switchToVerificationMethod(method: VerificationMethod) {
@@ -35,11 +34,6 @@ const router = createBrowserRouter([
         path: Pages.Scan,
         element: <Scan/>,
         loader: () => switchToVerificationMethod("SCAN"),
-      },
-      {
-        path: Pages.VerifyCredentials,
-        element: <Verify/>,
-        loader: () => switchToVerificationMethod("VERIFY"),
       },
       {
         path: Pages.Offline,

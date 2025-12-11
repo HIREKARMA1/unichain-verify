@@ -1,12 +1,11 @@
 import { useEffect, useState } from "react";
 import { convertToId, convertToTitleCase } from "../../../../utils/misc";
 import { VectorDown, VectorUp } from "../../../../utils/theme-utils";
-import { VpSubmissionResultInt } from "../../../../types/data-types";
 import DisplayVcDetailsModal from "./DisplayVcDetailsModal";
 import DisplayVcDetailView from "./DisplayVcDetailView";
 import { useTranslation } from "react-i18next";
 import { decodeSdJwtToken } from "../../../../utils/decodeSdJwt";
-import {getCredentialType} from "../../../../utils/commonUtils";
+import { getCredentialType } from "../../../../utils/commonUtils";
 
 const backgroundColorMapping: any = {
   SUCCESS: "bg-[#ECFFF6]",
@@ -18,15 +17,19 @@ const textColorMapping: any = {
   EXPIRED: "text-[#D98C00]",
   INVALID: "text-[#CB4241]",
 };
-
 const borderColorMapping: any = {
   SUCCESS: "border-[#ABEFC6]",
   EXPIRED: "border-[#E2CA9F]",
   INVALID: "border-[#D68E8D]",
 };
 
-function DisplayVcCardView(ViewVc: VpSubmissionResultInt) {
-  const { vc, vcStatus, view } = ViewVc;
+type DisplayVcCardProps = {
+  vc: any;
+  vcStatus: "SUCCESS" | "INVALID" | "EXPIRED";
+  view?: boolean;
+};
+
+function DisplayVcCardView({ vc, vcStatus, view }: DisplayVcCardProps) {
   const [showDetailView, setShowDetailView] = useState(view);
   const [isModalOpen, setModalOpen] = useState(false);
   const { t } = useTranslation("Verify");
@@ -86,9 +89,7 @@ function DisplayVcCardView(ViewVc: VpSubmissionResultInt) {
           <DisplayVcDetailView
             vc={claims}
             onExpand={() => setModalOpen(true)}
-            className={`${
-              view ? "h-auto" : "h-[257px]"
-            } rounded-t-0 rounded-b-lg overflow-y-auto`}
+            className={`${view ? "h-auto" : "h-[257px]"} rounded-t-0 rounded-b-lg overflow-y-auto`}
           />
         </div>
       )}

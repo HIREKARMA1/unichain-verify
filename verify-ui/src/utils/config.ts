@@ -4,7 +4,6 @@ import i18next from 'i18next';
 export const Pages = {
     Home: "/",
     Scan:"/scan",
-    VerifyCredentials: "/verify",
     Offline: "/offline",
     PageNotFound: "*"
 }
@@ -22,14 +21,6 @@ export const VerificationSteps: any = {
         QrCodePrompt: 1,
         Verifying: 2,
         DisplayResult: 3
-    },
-    "VERIFY": {
-        InitiateVpRequest: 1,
-        SelectCredential: 2,
-        RequestMissingCredential: 2,
-        ScanQrCode: 3,
-        SelectWallet:3,
-        DisplayResult: 4
     }
 }
 
@@ -67,32 +58,6 @@ export const getVerificationStepsContent = (): VerificationStepsContentType => {
                 description: i18next.t('VerificationStepsContent:UPLOAD.DisplayResult.description'),
             }
         ],
-        VERIFY: [
-            {
-                label: i18next.t('VerificationStepsContent:VERIFY.InitiateVpRequest.label'),
-                description: i18next.t('VerificationStepsContent:VERIFY.InitiateVpRequest.description'),
-            },
-            {
-                label: i18next.t('VerificationStepsContent:VERIFY.SelectCredential.label'),
-                description: i18next.t('VerificationStepsContent:VERIFY.SelectCredential.description'),
-            },
-            {
-              label: i18next.t("VerificationStepsContent:VERIFY.RequestMissingCredential.label"),
-              description: i18next.t("VerificationStepsContent:VERIFY.RequestMissingCredential.description"),
-            },
-            {
-                label: i18next.t('VerificationStepsContent:VERIFY.ScanQrCode.label'),
-                description: i18next.t('VerificationStepsContent:VERIFY.ScanQrCode.description'),
-            },
-            {
-                label: i18next.t('VerificationStepsContent:VERIFY.SelectWallet.label'),
-                description: i18next.t('VerificationStepsContent:VERIFY.SelectWallet.description'),
-            },
-            {
-                label: i18next.t('VerificationStepsContent:VERIFY.DisplayResult.label'),
-                description: i18next.t('VerificationStepsContent:VERIFY.DisplayResult.description'),
-            }
-        ],
         TO_BE_SELECTED: []
     };
 };
@@ -106,7 +71,6 @@ export const AlertMessages =()=> {
         qrNotDetected: {message: i18next.t("AlertMessages:qrNotDetected"), severity: "error"} as AlertInfo,
         qrNotSupported: {message: i18next.t("AlertMessages:qrNotSupported"), severity: "error"} as AlertInfo,
         unsupportedFileSize: {message: i18next.t("AlertMessages:unsupportedFileSize"), severity: "error"} as AlertInfo,
-        verificationMethodComingSoon: {message: i18next.t("AlertMessages:verificationMethodComingSoon"), severity: "warning"} as AlertInfo,
         unsupportedFileType: {message: i18next.t("AlertMessages:unsupportedFileType"), severity: "error"} as AlertInfo,
         pageNotFound: {message: i18next.t("AlertMessages:pageNotFound"), severity: "error"} as AlertInfo,
         failToGenerateQrCode: {message:i18next.t("AlertMessages:failToGenerateQrCode"), severity: "error"} as AlertInfo,
@@ -133,7 +97,6 @@ export const InternetConnectivityCheckTimeout = isNaN(InternetConnectivityTimeou
 const timeout = Number.parseInt(window._env_.DISPLAY_TIMEOUT);
 export const DisplayTimeout = isNaN(timeout) ? 10000 : timeout;
 
-export const OvpQrHeader = window._env_.OVP_QR_HEADER;
 
 let VCRenderOrders: any = {};
 let verifiableClaims: claim[] = [];
@@ -141,21 +104,6 @@ let verifiableClaims: claim[] = [];
 export const getVCRenderOrders = () => VCRenderOrders;
 export const getVerifiableClaims = () => verifiableClaims;
 
-export const initializeClaims = async () => {
-  try {
-    const response = await fetch(window._env_.VERIFIABLE_CLAIMS_CONFIG_URL);
-    if (!response.ok) {
-      throw new Error(`HTTP error! status: ${response.status}`);
-    }
-    const data = await response.json();
-    verifiableClaims = data.verifiableClaims as claim[];
-    VCRenderOrders = data.VCRenderOrders as any;
-  } catch (error) {
-    console.error("Error loading claims from ConfigMap:", error);
-  }
-};
-
-initializeClaims();
 
 export const backgroundColorMapping: any = {
   SUCCESS: "bg-success",

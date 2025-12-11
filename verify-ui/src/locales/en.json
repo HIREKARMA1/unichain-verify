@@ -10,13 +10,11 @@
   "Header": {
     "heading": "Verify credentials ",
     "headingHighlight": "with ease!",
-    "description": "Effortlessly verify credentials with Inji Verify! Just scan the QR code or upload it for instant validation, following the steps below."
+    "description": "Effortlessly verify credentials with  Crowdly! Just scan the QR code or upload it for instant validation, following the steps below."
   },
   "Tab": {
     "upload": "Upload QR Code",
-    "scan": "Scan QR Code",
-    "VP_Verification": "VP Verification",
-    "ble": "BLE"
+    "scan": "Scan QR Code"
   },
   "Upload": {
     "format": "Allowed file formats: PNG/JPEG/JPG/PDF \n File Size - 10KB to 5MB"
@@ -84,10 +82,6 @@
       }
     },
     "VERIFY": {
-      "InitiateVpRequest": {
-        "label": "Initiate VP Request Process",
-        "description": "Click <span> Request Verifiable Credentials <span> to initiate the credential verification process"
-      },
       "SelectCredential": {
         "label": "Select Credential Types",
         "description": "Choose the Verifiable Credentials (VCs) from the list to be requested from the mobile wallet."
@@ -123,7 +117,6 @@
     "qrNotDetected": "No MultiFormat Readers were able to detect the QR code.",
     "qrNotSupported": "QR code format is not supported.",
     "unsupportedFileSize": "File size not supported. The file size should be between 10 KB and 5 MB.",
-    "verificationMethodComingSoon": "Coming soon",
     "unsupportedFileType": "Unsupported file format. Allowed file formats are: png, jpeg, jpg, pdf",
     "pageNotFound": "Page Not Found!!",
     "failToGenerateQrCode": "Oops! We’re having trouble generating the verification request. Please try again later.",
@@ -133,25 +126,8 @@
     "validationFailure": "We couldn’t validate the verification response. Please ensure the response is correct and try again.",
     "incorrectCredential":"The credentials shared do not match the requested ones. Please provide the correct credentials and try again."
   },
-  "OvpErrors": {
-    "invalidScope": "Invalid Scope",
-    "invalidRequest": "Please check your input and try again",
-    "invalidClient": "Invalid Client",
-    "vpFormatsNotSupported": "VP Formats Not Supported",
-    "invalidPresentationDefinitionUri": "Invalid Presentation Definition URI",
-    "invalidPresentationDefinitionReference": "Invalid Presentation Definition Reference",
-    "resourceNotFound": "Something went wrong with your request. Please check and try again.",
-    "requestTimeOut": "The request took too long. Please try again later.",
-    "uriTooLong": "The URL is too long. Please use a shorter link.",
-    "internalServerError": "We're having trouble processing your request. Please try again later.",
-    "serverUnavailable": "The service is currently unavailable. Please try again later",
-    "invalidVpToken": "The credentials don't meet the requirements. Please check and try again.",
-    "unsupportedFormat": "VP Formats Not Supported",
-    "invalidResources": "The requested resource is invalid.",
-    "invalidParams": "Invalid Parameters!!"
-  },
   "CopyRight": {
-    "content": "2024 © MOSIP - All rights reserved."
+    "content": "2025 © Unichain - Powered by Crowdly - All rights reserved."
   },
   "CameraAccessDenied": {
     "header": "Camera Access Denied",

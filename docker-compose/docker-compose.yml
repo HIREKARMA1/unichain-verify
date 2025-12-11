@@ -3,7 +3,7 @@ version: '3.8'
 services:
   verify-service:
     container_name: verify-service
-    image: mosipdev/inji-verify-service:release-0.15.x
+    image: mosipid/inji-verify-service:0.15.1
     user: root
     ports:
       - "8080:8080"
@@ -25,11 +25,14 @@ services:
 
   verify-ui:
     container_name: verify-ui
-    image: mosipdev/inji-verify-ui:release-0.15.x
+    build:
+      context: ../verify-ui
+      dockerfile: Dockerfile
+    image: mosipid/inji-verify-ui:local
     ports:
       - "3000:8000"
     environment:
-      - DEFAULT_TITLE=Inji Verify
+      - DEFAULT_TITLE=Crowdly
       - DEFAULT_LANG=en
       - INTERNET_CONNECTIVITY_CHECK_ENDPOINT=${INTERNET_CONNECTIVITY_CHECK_ENDPOINT-https://dns.google/}
       - INTERNET_CONNECTIVITY_CHECK_TIMEOUT=${INTERNET_CONNECTIVITY_CHECK_TIMEOUT-10000}
